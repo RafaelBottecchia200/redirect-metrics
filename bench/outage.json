@@ -1,0 +1,15 @@
+{
+  "scenario": "Redis interruption",
+  "requestedRps": 450,
+  "duration": "14s",
+  "requests": 6301,
+  "requestsPerSecond": 450.01850684504205,
+  "failedChecks": 0,
+  "droppedIterations": 0,
+  "latencyMs": {
+    "median": 0.299181,
+    "p95": 3.657249,
+    "p99": 25.990734,
+    "max": 28.034841
+  }
+}

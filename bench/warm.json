@@ -1,0 +1,15 @@
+{
+  "scenario": "Warm Redis",
+  "requestedRps": 450,
+  "duration": "14s",
+  "requests": 6301,
+  "requestsPerSecond": 450.0260206887833,
+  "failedChecks": 0,
+  "droppedIterations": 0,
+  "latencyMs": {
+    "median": 0.283899,
+    "p95": 1.527372,
+    "p99": 4.997437,
+    "max": 54.651823
+  }
+}

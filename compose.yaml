@@ -1,0 +1,37 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: redirect
+      POSTGRES_USER: redirect
+      POSTGRES_PASSWORD: redirect
+    volumes:
+      - links:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U redirect -d redirect"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:8-alpine
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgres://redirect:redirect@postgres:5432/redirect?sslmode=disable
+      REDIS_URL: redis://redis:6379
+      CACHE_DISABLED: "${CACHE_DISABLED:-0}"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    ports:
+      - "127.0.0.1:8080:8080"
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    volumes:
+      - ./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "127.0.0.1:9090:9090"
+volumes:
+  links:

@@ -1,0 +1,47 @@
+[
+  {
+    "scenario": "Warm Redis",
+    "requestedRps": 450,
+    "duration": "14s",
+    "requests": 6301,
+    "requestsPerSecond": 450.0260206887833,
+    "failedChecks": 0,
+    "droppedIterations": 0,
+    "latencyMs": {
+      "median": 0.283899,
+      "p95": 1.527372,
+      "p99": 4.997437,
+      "max": 54.651823
+    }
+  },
+  {
+    "scenario": "Cache disabled",
+    "requestedRps": 450,
+    "duration": "14s",
+    "requests": 6301,
+    "requestsPerSecond": 449.7839296072192,
+    "failedChecks": 0,
+    "droppedIterations": 0,
+    "latencyMs": {
+      "median": 0.323623,
+      "p95": 1.609631,
+      "p99": 6.248117,
+      "max": 81.672515
+    }
+  },
+  {
+    "scenario": "Redis interruption",
+    "requestedRps": 450,
+    "duration": "14s",
+    "requests": 6301,
+    "requestsPerSecond": 450.01850684504205,
+    "failedChecks": 0,
+    "droppedIterations": 0,
+    "latencyMs": {
+      "median": 0.299181,
+      "p95": 3.657249,
+      "p99": 25.990734,
+      "max": 28.034841
+    }
+  }
+]

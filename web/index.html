@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#182338"><title>Redirect Metrics · Operations console</title>
+<link rel="stylesheet" href="/style.css"><script type="module" src="/main.js"></script>
+</head>
+<body>
+<header><strong>Redirect Metrics</strong><a href="/metrics">Prometheus metrics ↗</a></header>
+<main>
+<section class="intro"><small>LINK OPERATIONS</small><h1>Redirect console</h1><p>Create links, track recorded clicks and compare cache performance.</p></section>
+<div class="grid">
+<section class="panel"><h2>Shorten a URL</h2><form id="create">
+<label for="target">Destination</label><input id="target" type="url" placeholder="https://example.org/menu" maxlength="2048" required>
+<button class="primary">Create short link</button></form>
+<p id="message" role="status"></p><div id="created"></div></section>
+<section class="panel"><h2>Benchmark results</h2><p id="bench-note">Loading recorded k6 measurements…</p>
+<div id="benchmark"></div></section>
+</div>
+<section class="panel recent"><h2>Recent links</h2><p>Click counts update after the analytics writer flushes.</p>
+<div class="table"><table><thead><tr><th>Short link</th><th>Destination</th><th>Recorded clicks</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+</main>
+</body>
+</html>

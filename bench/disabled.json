@@ -1,0 +1,15 @@
+{
+  "scenario": "Cache disabled",
+  "requestedRps": 450,
+  "duration": "14s",
+  "requests": 6301,
+  "requestsPerSecond": 449.7839296072192,
+  "failedChecks": 0,
+  "droppedIterations": 0,
+  "latencyMs": {
+    "median": 0.323623,
+    "p95": 1.609631,
+    "p99": 6.248117,
+    "max": 81.672515
+  }
+}

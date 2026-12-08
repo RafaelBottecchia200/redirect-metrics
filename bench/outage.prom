@@ -1,0 +1,28 @@
+# HELP redirect_click_events_total Click events by outcome
+# TYPE redirect_click_events_total counter
+redirect_click_events_total{outcome="persisted"} 6341
+# HELP redirect_duration_seconds Redirect handler latency
+# TYPE redirect_duration_seconds histogram
+redirect_duration_seconds_bucket{le="0.0001"} 2291
+redirect_duration_seconds_bucket{le="0.00025"} 5720
+redirect_duration_seconds_bucket{le="0.0005"} 5882
+redirect_duration_seconds_bucket{le="0.001"} 5978
+redirect_duration_seconds_bucket{le="0.0025"} 6021
+redirect_duration_seconds_bucket{le="0.005"} 6028
+redirect_duration_seconds_bucket{le="0.01"} 6031
+redirect_duration_seconds_bucket{le="0.025"} 6145
+redirect_duration_seconds_bucket{le="0.05"} 6341
+redirect_duration_seconds_bucket{le="0.1"} 6341
+redirect_duration_seconds_bucket{le="0.25"} 6341
+redirect_duration_seconds_bucket{le="0.5"} 6341
+redirect_duration_seconds_bucket{le="1"} 6341
+redirect_duration_seconds_bucket{le="2"} 6341
+redirect_duration_seconds_bucket{le="+Inf"} 6341
+redirect_duration_seconds_sum 8.632603586999986
+redirect_duration_seconds_count 6341
+# HELP redirect_lookups_total Redirect lookups by source
+# TYPE redirect_lookups_total counter
+redirect_lookups_total{source="postgres"} 2630
+redirect_lookups_total{source="redis_error"} 2590
+redirect_lookups_total{source="redis_hit"} 3711
+redirect_lookups_total{source="redis_write_error"} 2589
